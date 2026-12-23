@@ -1,8 +1,9 @@
 # Yuva Intern – Web Development Winter Internship
 ## Week 2 Report: Style It with CSS
 
-**Student Name:** ____________________  
-**Date:** ____________________  
+**Student Name:**chaitanya kherde
+**Date:** 23/12/2026
+
 **GitHub Project:** https://github.com/5111755-svg/yuvaintern-week1-portfolio
 
 ### 1. Objective
