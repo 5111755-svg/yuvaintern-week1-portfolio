@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio website showcasing skills, projects and contact information.">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="#home">YourName<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M</p><h1>Your Name</h1>
+        <h2>Student &amp; Aspiring Web Developer</h2>
+        <p class="intro">I enjoy learning technology and building clean, useful and user-friendly websites. Welcome to my portfolio.</p>
+        <a class="button" href="#projects">Explore My Work</a>
+      </div>
+      <div class="hero-art" role="img" aria-label="Decorative illustration representing web development">
+        <div class="code-window"><div class="window-dots"><i></i><i></i><i></i></div>
+          <p><span class="pink">const</span> developer = {</p>
+          <p class="indent">name: <span class="green">'Your Name'</span>,</p>
+          <p class="indent">learning: <span class="green">'Web Development'</span>,</p>
+          <p class="indent">creative: <span class="blue">true</span></p><p>};</p>
+        </div>
+      </div>
+    </section>
+  </header>
+  <main>
+    <section class="section about" id="about">
+      <div class="section-heading"><p class="eyebrow">GET TO KNOW ME</p><h2>About Me</h2></div>
+      <div class="about-panel"><div class="about-mark" aria-hidden="true">YN</div><div>
+        <h3>A curious learner with a passion for technology</h3>
+        <p>I am a student interested in web development and computer technologies. I am developing my skills in HTML and CSS by creating practical projects. I believe in learning through practice, improving step by step and creating digital experiences that are simple and accessible.</p>
+        <p>My current goal is to strengthen my front-end development fundamentals and build a portfolio of useful projects.</p>
+      </div></div>
+    </section>
+    <section class="section skills" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I AM LEARNING</p><h2>My Skills</h2></div>
+      <ul class="skill-list">
+        <li><span>HTML5</span><span class="skill-level">Page structure</span></li>
+        <li><span>CSS3</span><span class="skill-level">Styling &amp; layout</span></li>
+        <li><span>Responsive Design</span><span class="skill-level">Mobile-friendly pages</span></li>
+        <li><span>Problem Solving</span><span class="skill-level">Logical thinking</span></li>
+      </ul>
+    </section>
+    <section class="section projects" id="projects">
+      <div class="section-heading"><p class="eyebrow">SELECTED WORK</p><h2>My Projects</h2></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-number">01</div><h3>Personal Portfolio</h3><p>A responsive portfolio page to introduce myself, present my skills and share contact information.</p><div class="tags"><span>HTML</span><span>CSS</span></div></article>
+        <article class="project-card"><div class="project-number">02</div><h3>Student Study Planner</h3><p>A concept page for organizing study subjects, daily tasks and academic goals in one place.</p><div class="tags"><span>HTML</span><span>UI Design</span></div></article>
+        <article class="project-card"><div class="project-number">03</div><h3>College Event Page</h3><p>A sample event information page showing event details, schedule and registration information.</p><div class="tags"><span>HTML</span><span>CSS</span></div></article>
+      </div>
+      <p class="small-note">The three cards are sample project concepts for this assignment. Replace them with your completed projects when available.</p>
+    </section>
+    <section class="section contact" id="contact">
+      <div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Contact Me</h2></div>
+      <div class="contact-layout">
+        <div><h3>Have a question or an opportunity?</h3><p>Send a message using the form. This demonstration validates the fields in the browser; it does not send or store messages.</p><p class="contact-detail"><strong>Email:</strong> your.email@example.com</p><p class="contact-detail"><strong>Location:</strong> Your City, India</p></div>
+        <form id="contact-form">
+          <label for="name">Name</label><input type="text" id="name" name="name" placeholder="Enter your name" required>
+          <label for="email">Email</label><input type="email" id="email" name="email" placeholder="Enter your email" required>
+          <label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Write your message" required></textarea>
+          <button class="button" type="submit">Submit Message</button><p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><p>&copy; 2026 Your Name. Created as a Week 1 HTML portfolio assignment.</p><a href="#home">Back to top ↑</a></footer>
+  <script>
+    // Front-end demonstration only: no message is sent to a server.
+    document.getElementById('contact-form').addEventListener('submit', function (event) {
+      event.preventDefault();
+      document.getElementById('form-status').textContent =
+        'Thank you! The form fields are valid. Connect a backend to send messages.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
