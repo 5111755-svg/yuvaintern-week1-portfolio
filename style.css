@@ -78,3 +78,40 @@ form .button { justify-self: start; margin-top: 8px; }
   .section { padding-top: 60px; padding-bottom: 60px; }
   .site-footer { align-items: flex-start; flex-direction: column; }
 }
+
+
+/* Week 3 JavaScript features: theme variables and controls */
+body, .site-header, .project-card, .about-panel, .skill-list li, input, textarea {
+  transition: background-color .25s ease, color .25s ease, border-color .25s ease;
+}
+.theme-toggle {
+  border: 1px solid var(--line); border-radius: 8px; background: var(--white);
+  color: var(--ink); padding: 9px 13px; font: inherit; font-size: .85rem;
+  font-weight: 700; cursor: pointer;
+}
+.theme-toggle:hover { border-color: var(--purple); color: var(--purple); }
+body.dark-theme {
+  --ink: #f2f3fa; --muted: #b5bbce; --paper: #171a28;
+  --white: #202438; --line: #383d54; --purple: #b59aff; --pink: #ff8db8;
+  background: #202438; color: var(--ink);
+}
+body.dark-theme .site-header { background: radial-gradient(circle at 80% 20%, #393052 0, transparent 28%), var(--paper); }
+body.dark-theme .code-window { background: #101321; }
+body.dark-theme .project-card, body.dark-theme .about-panel,
+body.dark-theme .skill-list li, body.dark-theme input, body.dark-theme textarea,
+body.dark-theme .theme-toggle { background: #252a40; color: var(--ink); border-color: var(--line); }
+body.dark-theme .tags span { background: #393052; color: #d9caff; }
+body.dark-theme .button { background: #7958c9; color: #fff; }
+.field-error { min-height: 18px; margin: -5px 0 2px; color: #c0394b !important; font-size: .82rem; }
+input.invalid, textarea.invalid { border: 2px solid #c0394b; }
+.back-to-top {
+  position: fixed; right: 22px; bottom: 22px; width: 46px; height: 46px;
+  border: 0; border-radius: 50%; background: var(--purple); color: #fff;
+  font-size: 1.5rem; cursor: pointer; box-shadow: 0 6px 18px #0002;
+  opacity: 0; visibility: hidden; transform: translateY(10px);
+  transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+}
+.back-to-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
+@media (max-width: 760px) {
+  .theme-toggle { align-self: flex-start; }
+}
